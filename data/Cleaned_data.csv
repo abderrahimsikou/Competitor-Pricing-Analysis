@@ -1,0 +1,41 @@
+product_name,price,old_price,discount,store,discount_value,on_sale,discount_type
+Oud Vanille Franck Olivier-FRANCK OLIVIER,300,450,-33%,riha,33,TRUE,percentage
+ROSES VANILLE Eau de parfum- MANCERA,899,1000,-10%,riha,10,TRUE,percentage
+Arabians Tonka-Montale,990,1090,-9%,riha,9,TRUE,percentage
+Rebel Afnan Eau de Parfum 100ml,550,650,-15%,riha,15,TRUE,percentage
+INSTANT CRUSH – MANCERA,899,1000,-10%,riha,10,TRUE,percentage
+Franck Olivier Pure Addiction eau de parfum pour homme et femme 100ml,330,400,-18%,riha,18,TRUE,percentage
+Decantage Coco Mademoiselle Chanel eau de parfum,100,180,,riha,,FALSE,none
+cantage 9PM Rebel Afnan Eau de Parfum,50,100,,riha,,FALSE,none
+PASSIONE GIORGIO ARMANI,550,999,VENTE,riha,,TRUE,label
+LIBRE YVES SAINT LAURENT,850,1050,,riha,,FALSE,none
+GOOD GIRL – CAROLINA HERRERA,520,690,VENTE,riha,,TRUE,label
+La Belle-Jean Paul Gaultier Eau de Parfum,700,850,,riha,,FALSE,none
+MON PARIS – YVES SAINT LAURENT,700,950,VENTE,riha,,TRUE,label
+Interdit Givenchy Eau de Parfum Rouge pour femme 90ml/50ml,850,13350,VENTE,riha,,TRUE,label
+JARDIN EXCLUSIF Eau de parfum- MANCERA,899,1000,-10%,riha,10,TRUE,percentage
+Scandal-Jean Paul Gaultier,580,790,VENTE,riha,,TRUE,label
+le-Lancome,700,990,VENTE,riha,,TRUE,label
+BLACK OPIUM – YVES SAINT LAURENT,750,950,,riha,,FALSE,none
+OLYMPEA – PACO RABANNE EAU DE PARFUM,600,650,VENTE,riha,,TRUE,label
+LIGHT BLUE EAU INTENSE – DOLCE GABBANA,780,950,VENTE,riha,,TRUE,label
+MARC JACOBS - PERFECT EAU DE PARFUM,998.9,1427,-30%,palmarosa,30,TRUE,percentage
+ELIE SAAB - LE PARFUM,548.8,784,-30%,palmarosa,30,TRUE,percentage
+ELIE SAAB - LE PARFUM ROYAL,548.8,784,-30%,palmarosa,30,TRUE,percentage
+ELIE SAAB - GIRL OF NOW,525,750,-30%,palmarosa,30,TRUE,percentage
+NARCISO RODRIGUEZ - FOR HER EAU DE PARFUM,874.3,1249,-30%,palmarosa,30,TRUE,percentage
+NARCISO RODRIGUEZ - FLEUR DE MUSC FOR HER EAU DE PARFUM,1121.4,1602,-30%,palmarosa,30,TRUE,percentage
+NARCISO RODRIGUEZ - POUDRÉE EAU DE PARFUM,600.6,858,-30%,palmarosa,30,TRUE,percentage
+GUCCI - BLOOM EAU DE PARFUM,855.4,1222,-30%,palmarosa,30,TRUE,percentage
+NARCISO RODRIGUEZ - AMBRÉE EAU DE PARFUM,562.8,804,-30%,palmarosa,30,TRUE,percentage
+BOSS - ALIVE EAU DE PARFUM,1018.5,1455,-30%,palmarosa,30,TRUE,percentage
+BURBERRY - MY BURBERRY EDP,751.1,1073,-30%,palmarosa,30,TRUE,percentage
+BURBERRY - MY BURBERRY BLUSH,751.1,1073,-30%,palmarosa,30,TRUE,percentage
+BURBERRY - MY BURBERRY BLACK PARFUM,751.1,1073,-30%,palmarosa,30,TRUE,percentage
+GIORGIO ARMANI - SI FIORI,868,1240,-30%,palmarosa,30,TRUE,percentage
+GIORGIO ARMANI - SI EAU DE PARFUM,630,900,-30%,palmarosa,30,TRUE,percentage
+ARMANI - SI EDP 100ML,1155,1650,-30%,palmarosa,30,TRUE,percentage
+GIVENCHY - L'INTERDIT EAU DE PARFUM,655.2,936,-30%,palmarosa,30,TRUE,percentage
+HERMES - TWILLY D'HERMÈS,787.5,1125,-30%,palmarosa,30,TRUE,percentage
+HERMES - TWILLY D'HERMES EAU DE PARFUM 85ML,1055.6,1508,-30%,palmarosa,30,TRUE,percentage
+NARCISO RODRIGUEZ - FOR HER MUSC NOIR EAU DE PARFUM,846.3,1209,-30%,palmarosa,30,TRUE,percentage
